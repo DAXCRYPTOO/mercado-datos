@@ -1,83 +1,67 @@
-# En vivo de Alejandro Salomon · 2026-12-28
+# En vivo de Alejandro Salomon · 2026-12-30
 
-Video: https://www.youtube.com/watch?v=JZlAl6PXDa4 · resumen automático (subtítulos + Whisper + Claude), generado 2026-12-30 23:37.
+Video: https://www.youtube.com/watch?v=4N75IqqZw6E · resumen automático (subtítulos + Whisper + Claude), generado 2026-12-30 23:48.
 
-**En vivo del 28-dic-2026 (JZlAl6PXDa4).** Las señales de "hoy" y "esta noche" ya tienen dos días. **SUI no se menciona** en ninguno de los dos textos.
+**Antes de leer:** **ETH y SUI no aparecen** en estos textos, y de **SOL no dan ningún precio**. Tampoco oí mencionar oro, Fed, GENIUS ni CLARITY. Los minutos van en h:mm.
 
 ## 1. Tesis de Salomón
-El dólar tiene fuerza a corto plazo y puede arrastrar a todo; BTC sigue un ciclo de liquidez de unos 4 años.
-Espera otra bajada en BTC, planea un long en los "43 altos" y ve un rebote antes de caer otra vez.
-A largo plazo sigue alcista.
+El dólar fuerte acabará en un susto (cree que un hackeo ligado a la IA), caída rápida y rescate con muchísima impresión de dinero.
+Antes o alrededor de eso ve un "pump de salida"; BTC aún puede hacer un mínimo más bajo.
+Invierte a 4 años, sin apalancamiento, y compra más si se desploma.
 
-## 2. Tesis de Alex
-Bajo 50,000 no hay mercado alcista en BTC; se inclina a que caiga.
-Su zona principal de fondo es 38,000; si recupera 50,000, apunta a 55,000–62,000.
-Dólar fuerte y dominancia de Tether alcista son malas señales para cripto.
-
-*Los textos no permiten distinguir a Farhan; atribuyo el análisis en inglés a Alex.*
+## 2. Tesis de Farhan y Alex
+**Alex:** bajista mientras BTC siga bajo 50k; el dólar está rompiendo al alza y presiona el riesgo.
+**Farhan:** indecisión; se inclina a ver primero 50k, salvo que se pierdan 47k.
+Ambos: recuperar 50k abre la puerta a 55k.
 
 ## 3. Niveles
-
-| Activo | Nivel | Qué es | Quién, minuto |
+| Activo | Quién | Nivel y qué es | Min |
 |---|---|---|---|
-| BTC | 50,000 | Resistencia clave; invalida la idea bajista | Alex 0:51 |
-| BTC | ~50,500 | Stop del corto | Alex 4:01 |
-| BTC | 55,000–62,000 | Objetivo si recupera 50k | Alex 0:52, 1:05 |
-| BTC | 45,500 | Soporte; perderlo abre la caída | Alex 1:03 |
-| BTC | 43,900 | Objetivo bajista mínimo | Salo 2:37 |
-| BTC | 38,000 | Fondo probable | Alex 1:25; Salo 2:28 |
-| BTC | 22,000 | Objetivo si pierde 38k | Alex 1:29 |
-| BTC | 87,000 | Confirmación alcista mayor | Salo 2:29 |
-| ETH | 1,400 / 1,600 | Soporte recuperado / rechazo | Alex 1:55–1:56 |
-| SOL | 57–58 | Soporte | Alex 1:44; Salo 2:35 |
-| SOL | 54, 52, 50 | Soportes u objetivos siguientes | Salo 2:35 |
-| SOL | 76 | Objetivo si aguanta y rompe | Alex 1:43 |
-| DXY | 106 | Soporte; perderlo debilita la idea alcista | Alex 2:04, 2:12 |
-| DXY | 107.50–108 | Objetivo | Alex 2:12 |
-| DXY | 110 | Objetivo si se destapa | Salo 2:17 |
-| Dominancia Tether | 9.5% | Soporte; perderlo favorece a cripto | Alex 1:44 |
-| Dominancia Tether | 10.3% | Objetivo | Alex 1:45 |
-| Dominancia BTC | 59.69% / 57.4% | Niveles de ruptura bajista | Alex 1:51 |
-| Total cripto | 1.67 billones USD | Soporte (mediana) | Alex 1:41 |
-| Peso (USD/MXN) | 21–22 | Objetivo | Alex 2:08 |
-| Coinbase | 79–80 / 116 | Compra / confirma fondo | Alex 3:25 |
-| CAT | 595–597; 605 | Entrada en corto; stop | Alex 3:42 |
-| Café | 236 | Soporte anual | Salo 3:21 |
-| KTOS | 33 | Soporte decisivo | Alex 2:47 |
-| QFIN | ~6.38–6.41 | Recuperación necesaria | Alex 2:59 |
-| TSSI | 4.40 / 7 | Invalidación / recuperación | Alex 3:58–3:59 |
+| BTC | Alex | 50k resistencia clave; si la recupera, 55k | 0:50 |
+| BTC | Alex | 45,600 objetivo; 38–39k siguiente (posible suelo) | 0:58 |
+| BTC | Alex | Si no aguanta 38k: 15–22k | 1:14 |
+| BTC | Alex | Stop de su corto: 51k (antes 50,100) | 4:00 |
+| BTC | Farhan | Cierre bajo 47,670: 42–44k | 1:35 |
+| BTC | Farhan | Cierre sobre 49,375 invalida la señal bajista diaria | 1:53 |
+| BTC | Farhan | Sobre 47k puede ir a 50k; luego 55k | 2:03 |
+| BTC | Salomón | 44,400 / 43,300 / 42,300: compras (long) por partes | 2:29 |
+| BTC | Salomón | 51k: probable rechazo | 2:30 |
+| BTC | Salomón | Bajo 46k espera 42k | 2:43 |
+| BTC | Salomón | Cierre mensual sobre 62k: cambio de tendencia | 2:37 |
+| DXY (dólar) | Alex | 106 soporte; 107.60–107.69 y 110 objetivos | 0:45–0:47 |
+| DXY | Salomón | Posibles topes: 107–108, 115 o 120 | 2:46 |
+| S&P (futuros) | Alex | Entrada de su corto: 7,465 | 1:28 |
+| Dominancia USDT | Alex | Sobre 9.5%: hacia 11.4–13% | 1:22 |
+| Dominancia USDT | Farhan | Cierre bajo 9.345%: señal de bajada | 1:52 |
+| Dominancia BTC | Alex | 51% objetivo | 1:30 |
+| Cripto total | Alex | 1.77 billones resistencia; 1.48 objetivo | 1:23–1:26 |
 
-**SPX, oro y tasas:** sin cifras claras (el oro ni se menciona).
+Dejé fuera las acciones (Strategy, Circle, Robinhood, etc.) y HYPE.
 
-## 4. Macro
-- **Dólar:** fuerte (Alex 1:57–2:07; Salo 2:17).
-- **Inflación:** Salo la atribuye al crédito (2:19).
-- **Liquidez:** ciclo de ~4 años (Salo 2:21).
-- **Tasas:** una caída del bono a 10 años apuntaría a un escenario tipo 2006–2007, con la bolsa subiendo antes de caer fuerte (Salo 2:22–2:23).
-- **Cuba:** Salo dice que es por petróleo y que no justifica la caída (0:06, 2:37).
-- **Fed, empleo, GENIUS y CLARITY:** no se mencionan.
+## 4. Macro (casi todo de Salomón)
+- **Dólar:** DXY en 107, lo ve alarmante (0:05).
+- **Impresión:** 7 billones de dólares como mínimo, hasta 21 (0:21, 0:32).
+- **Empleo:** la IA causará despidos masivos y recesión, pero "no es ahorita" (0:25).
+- **Inflación y tasas:** culpa al crédito y la impresión; dice que subir intereses también crea inflación (0:28–0:29).
+- **Liquidez:** espera "el QE más grande de la historia" y después altseason (2:19).
 
 ## 5. Qué hacen o recomiendan
-- **Alex:** "This is a no trade zone" (1:04).
-- **Alex, corto:** solo si BTC pierde la EMA diaria de 9 (4:01).
-- **Alex, spot:** "I'm buying the dip actively in this region" (2:10). El long apalancado, solo sobre 50k.
-- **Salo:** "lo mejor que puedes hacer es esperar al long" (2:40).
-- **Salo, capital nuevo:** "Yo lo voy a hacer en strategy" (3:37).
+- **Salomón:** "no te apalanques" y "cuando veas todo barato, cómpralo" (0:34). Recomienda fondos indexados (0:36). Quiere añadir en Strategy y Solana (2:11). No quiere vender (2:15).
+- **Alex:** está en corto; "as long as you're under 50,000, you're cautious" (4:00).
+- **Farhan:** "as long as you're below $50,000, nothing to be excited for" (3:59).
 
 ## 6. Conceptos
-- **EMA/SMA:** promedios móviles del precio.
-- **Reclaim:** recuperar un nivel y sostenerlo con cierres.
-- **Retest/throwback:** volver a probar un nivel roto.
-- **SFP/deviation:** ruptura falsa que regresa.
-- **HPDR:** bandas que marcan precios estadísticamente extremos.
-- **BBWP:** mide si la volatilidad está comprimida o expandida.
-- **Divergencia:** precio e indicador (RSI, MACD) se contradicen.
-- **Cruce plateado:** cruce de promedios que señala tendencia.
-- **Dominancia:** peso de una moneda en el mercado cripto.
+- **EMA/SMA (9, 21, 100, 200):** promedios del precio que sirven de soporte o resistencia.
+- **Cruce plateado:** cruce de los promedios 21 y 55.
+- **Divergencia:** el precio y un indicador (RSI, MACD) se contradicen; la "oculta" sugiere que la tendencia continúa.
+- **SFP:** el precio barre un máximo o mínimo y se regresa.
+- **Corto / long:** apostar a la baja / al alza.
+- **Dominancia:** porcentaje del mercado cripto que ocupa una moneda.
+- **QE:** el banco central inyecta dinero.
 
-## 7. No quedó claro
-- Alex dice "I'm pretty bullish" (1:37), contrario a todo lo demás; puede ser error del subtítulo.
-- Salo menciona 59 como nivel para emocionarse (2:34); no se sabe si es de BTC o SOL.
-- Alex da varios pisos (43.5k, 38k, "low 35s"); 38k es el que más repite.
-- Las cifras de Copen y los niveles de Salo en TSSI salen confusos.
-- Los minutos de las partes en español son aproximados.
+## 7. Lo que no quedó claro
+- **Orden del movimiento:** Alex está en corto pero admite un rebote a 50k en enero. Salomón se contradice sobre si primero baja o sube (2:30).
+- **Promedio mensual de 100:** Alex y Farhan lo ponen en 50k; Salomón en 49k.
+- **Cifras dudosas:** el "106.65" del DXY, el "8.57%" de dominancia USDT y un posible fondo de BTC en 34,400 sin plazo claro (2:32).
+- **"3,700":** Farhan lo dice hablando del gráfico de 6 meses de BTC (1:57). No lo tomes como nivel de ETH.
+- **"ETH trigger":** en los subtítulos parece ser "ETA", su academia, no Ethereum.
